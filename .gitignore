@@ -1,0 +1,16 @@
+/target/
+__pycache__/
+.DS_Store
+*.[bB][iI][nN]
+roms/
+catalog.tsv
+patches.json
+
+*.log
+compile.sh
+TEST.md
+SD/**/Resources/
+*.syx
+*.pcb
+*.bnk
+*.dat
